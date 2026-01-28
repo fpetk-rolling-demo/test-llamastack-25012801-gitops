@@ -1,0 +1,18 @@
+# Service for Kubernetes MCP Server
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app.kubernetes.io/instance: test-llamastack-25012801-mcp-server
+    app.kubernetes.io/managed-by: kustomize
+    app.kubernetes.io/name: test-llamastack-25012801-mcp-server
+  name: test-llamastack-25012801-mcp-server
+spec:
+  ports:
+    - port: 8080
+      protocol: TCP
+      targetPort: 8080
+      name: http
+  selector:
+    app.kubernetes.io/instance: test-llamastack-25012801-mcp-server
+
